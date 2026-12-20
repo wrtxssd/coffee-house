@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COFFEE HOUSE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">☕ COFFEE HOUSE</a>
+
+  <nav>
+    <a href="#home">Главная</a>
+    <a href="#menu">Меню</a>
+    <a href="#about">О нас</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <button class="cart-button" id="cartButton">
+    🛒 Корзина <span id="cartCount">0</span>
+  </button>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="eyebrow">КОФЕ С ЛЮБОВЬЮ</span>
+      <h1>Твой идеальный<br>момент с кофе</h1>
+      <p>Свежие зёрна, нежный вкус и атмосфера,
+      в которую хочется возвращаться.</p>
+      <a href="#menu" class="main-button">Выбрать кофе</a>
+    </div>
+  </section>
+
+  <section class="menu-section" id="menu">
+    <div class="section-heading">
+      <span class="eyebrow">НАШ ВЫБОР</span>
+      <h2>Попробуй наш кофе</h2>
+      <p>Приготовлено с заботой о каждом госте.</p>
+    </div>
+
+    <div class="products">
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=700" alt="Капучино">
+        <div class="product-info">
+          <h3>Капучино</h3>
+          <p>Эспрессо и нежная молочная пенка.</p>
+          <div class="product-bottom">
+            <strong>220 ₽</strong>
+            <button class="add-button" data-id="1">В корзину +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700" alt="Латте">
+        <div class="product-info">
+          <h3>Латте</h3>
+          <p>Мягкий кофейный вкус с молоком.</p>
+          <div class="product-bottom">
+            <strong>250 ₽</strong>
+            <button class="add-button" data-id="2">В корзину +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=700" alt="Американо">
+        <div class="product-info">
+          <h3>Американо</h3>
+          <p>Классический насыщенный кофе.</p>
+          <div class="product-bottom">
+            <strong>180 ₽</strong>
+            <button class="add-button" data-id="3">В корзину +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=700" alt="Мокачино">
+        <div class="product-info">
+          <h3>Мокачино</h3>
+          <p>Кофе с шоколадом и молоком.</p>
+          <div class="product-bottom">
+            <strong>290 ₽</strong>
+            <button class="add-button" data-id="4">В корзину +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=700" alt="Флэт уайт">
+        <div class="product-info">
+          <h3>Флэт уайт</h3>
+          <p>Крепкий кофе с бархатистым молоком.</p>
+          <div class="product-bottom">
+            <strong>270 ₽</strong>
+            <button class="add-button" data-id="5">В корзину +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=700" alt="Айс-кофе">
+        <div class="product-info">
+          <h3>Айс-кофе</h3>
+          <p>Освежающий холодный кофейный напиток.</p>
+          <div class="product-bottom">
+            <strong>260 ₽</strong>
+            <button class="add-button" data-id="6">В корзину +</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div>
+      <span class="eyebrow">НАША ИСТОРИЯ</span>
+      <h2>Кофе — это больше, чем напиток</h2>
+      <p>COFFEE HOUSE — место, где каждый глоток
+      дарит немного тепла, уюта и вдохновения.</p>
+    </div>
+    <div class="about-icon">☕</div>
+  </section>
+
+  <section class="contacts">
+    <h2>Ждём тебя в гости!</h2>
+    <p>Каждый день с 08:00 до 22:00</p>
+    <p>Адрес: укажи адрес своей кофейни</p>
+  </section>
+</main>
+
+
+<!-- КОНТАКТЫ -->
+<section class="contacts" id="contacts">
+  <div class="section-heading">
+    <span class="eyebrow">МЫ ЖДЁМ ТЕБЯ</span>
+    <h2>Загляни на чашечку кофе</h2>
+    <p>Будем рады видеть тебя в нашей кофейне!</p>
+  </div>
+
+  <div class="contacts-grid">
+
+    <div class="contact-card">
+      <div class="contact-icon">📍</div>
+      <h3>Наш адрес</h3>
+      <p>Укажи адрес своей кофейни</p>
+    </div>
+
+    <div class="contact-card">
+      <div class="contact-icon">📞</div>
+      <h3>Телефон</h3>
+      <p>+7 (900) 000-00-00</p>
+    </div>
+
+    <div class="contact-card">
+      <div class="contact-icon">🕒</div>
+      <h3>Время работы</h3>
+      <p>Пн–Вс: 09:00–22:00</p>
+    </div>
+
+  </div>
+
+  <div class="contact-action">
+    <h3>Хочешь задать вопрос?</h3>
+    <p>Свяжись с нами по телефону.</p>
+    <a href="tel:+79000000000" class="main-button">
+      Позвонить нам
+    </a>
+  </div>
+</section>
+<footer>
+  <p>© 2026 COFFEE HOUSE. Учебный проект.</p>
+</footer>
+
+
+<!-- ОТЗЫВЫ КЛИЕНТОВ -->
+<section class="reviews" id="reviews">
+  <div class="section-heading">
+    <span class="eyebrow">НАШИ ГОСТИ</span>
+    <h2>Что говорят клиенты</h2>
+    <p>Нам приятно делать ваш день немного лучше.</p>
+  </div>
+
+  <div class="reviews-grid">
+    <article class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>Очень вкусный кофе! Уютная атмосфера и приятное обслуживание.</p>
+      <h3>Анна</h3>
+      <span>Демонстрационный отзыв</span>
+    </article>
+
+    <article class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>Лучший латте, который я пробовал. Обязательно вернусь!</p>
+      <h3>Максим</h3>
+      <span>Демонстрационный отзыв</span>
+    </article>
+
+    <article class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>Красивое место, вкусные напитки и приятная атмосфера.</p>
+      <h3>Екатерина</h3>
+      <span>Демонстрационный отзыв</span>
+    </article>
+  </div>
+</section>
+<!-- Корзина -->
+<div class="cart-overlay" id="cartOverlay">
+  <div class="cart">
+    <div class="cart-header">
+      <h2>🛒 Твоя корзина</h2>
+      <button id="closeCart" class="close-button">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+      Корзина пока пустая.
+    </div>
+
+    <div class="cart-footer">
+      <div class="total">
+        Итого: <strong id="cartTotal">0 ₽</strong>
+      </div>
+      <button id="checkoutButton" class="main-button checkout">
+        Оформить заказ
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Оформление заказа -->
+<div class="order-overlay" id="orderOverlay">
+  <div class="order-form">
+    <button class="close-button order-close" id="closeOrder">✕</button>
+
+    <h2>Оформление заказа ☕</h2>
+    <p class="form-description">Заполни данные для оформления заказа.</p>
+
+    <form id="orderForm">
+      <label for="customerName">Твоё имя</label>
+      <input type="text" id="customerName"
+        placeholder="Например, Алексей" required maxlength="50">
+
+      <label for="customerPhone">Телефон</label>
+      <input type="tel" id="customerPhone"
+        placeholder="+7 900 000-00-00" required maxlength="25">
+
+      <label for="deliveryType">Способ получения</label>
+      <select id="deliveryType">
+        <option value="Самовывоз">Самовывоз</option>
+        <option value="Доставка">Доставка</option>
+      </select>
+
+      <label for="customerComment">Комментарий (необязательно)</label>
+      <textarea id="customerComment"
+        placeholder="Например, без сахара..." rows="3" maxlength="300"></textarea>
+
+      <div class="form-total">
+        Сумма заказа: <strong id="formTotal">0 ₽</strong>
+      </div>
+
+      <button type="submit" class="main-button checkout">
+        Подтвердить заказ
+      </button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
